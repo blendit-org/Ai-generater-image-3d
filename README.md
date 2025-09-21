@@ -1,5 +1,4 @@
-```markdown
-# 🎨🖼️ Generate3D Backend (FastAPI + Stability AI)
+# Generate3D Backend (FastAPI + Stability AI)
 
 This backend provides AI-powered **Text-to-Image** and **Image-to-3D** generation using the [Stability AI API](https://platform.stability.ai/).  
 It is built with **FastAPI** and is designed to connect seamlessly with a React frontend (or any other client).
@@ -17,7 +16,6 @@ It is built with **FastAPI** and is designed to connect seamlessly with a React 
 ---
 
 ## 📂 Project Structure
-```
 
 Generate3D-Backend
 ├
@@ -32,8 +30,6 @@ Generate3D-Backend
 │ └─ generate3d.py
 ├─ requirements.txt
 ├─ venv
-
-````
 
 ---
 
@@ -165,3 +161,4 @@ allow_origins=["https://yourfrontend.com"]
 - [Stability AI API](https://platform.stability.ai/)
 
 ---
+
